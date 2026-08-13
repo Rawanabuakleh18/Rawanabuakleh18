@@ -1,47 +1,68 @@
-# Hi, I'm Rawan Abuakleh 👋
+# I'm Rawan Abuakleh
 
-🎓 Information Technology Student at Al-Quds University
-💻 Software Development & AI Enthusiast
-🤖 Interested in Artificial Intelligence, Computer Vision & Full-Stack Development
+I'm an Information Technology student at Al-Quds University with an interest in
+software development, artificial intelligence, and computer vision.
 
-## 🚀 About Me
+I like building practical projects that turn ideas into working applications.
+My experience includes web and mobile development, backend systems, databases,
+and machine learning projects.
 
-I'm an Information Technology student passionate about building practical software solutions and exploring AI technologies.
+## About Me
 
-I enjoy working on projects that combine software development, machine learning, and real-world applications. I'm always learning, building, and improving my technical skills.
+- Information Technology Student at Al-Quds University
+- Interested in Software Development and AI
+- Working with Computer Vision and Machine Learning
+- Building Web and Mobile Applications
+- Interested in backend systems, databases, and software engineering
 
-## 🛠️ Tech Stack
+## Technical Skills
 
-**Languages:**
+**Programming:**  
 Python · JavaScript · TypeScript · SQL
 
-**Web & Mobile:**
+**Web & Mobile:**  
 React · React Native · Django · Node.js · Express
 
-**AI & Data:**
+**AI & Computer Vision:**  
 Machine Learning · Computer Vision · YOLO · PyTorch
 
-**Databases & Tools:**
+**Databases & Tools:**  
 PostgreSQL · MongoDB · Git · GitHub · Docker
 
-## 🔬 Research
+## Projects
 
-Currently working on research related to **AI-based marine debris detection and computer vision**, with a focus on evaluating object detection models across different environments.
+### Marine Debris Detection
 
-## 🚀 Featured Projects
+Computer vision project for detecting marine debris using object detection
+models and evaluating their performance across different environments.
 
-* 🌍 **Travel Tracker** — A web application developed during an international training exchange program using Python, designed to help users track and manage their travel experiences.
-* 🤖 **Marine Debris Detection** — Computer vision project for detecting marine debris using deep learning and object detection models.
-* 🛠️ **Computerized Maintenance Management System (CMMS)** — A maintenance management system for managing industrial equipment and maintenance operations.
-* 📱 **Restaurant Finder** — React Native mobile application with external API integration, location services, and favorite restaurants management.
-* 📝 **MERN Blog Platform** — Full-stack blog platform built with React, Node.js, Express, and MongoDB.
+### Computerized Maintenance Management System
 
-## 🌱 Currently Learning
+A web-based system developed for managing industrial equipment, maintenance
+records, and maintenance operations.
 
-* Advanced Machine Learning & Computer Vision
-* Full-Stack Development
-* Software Engineering & System Design
+### Restaurant Finder
 
-## 📫 Connect With Me
+A React Native mobile application that uses an external restaurant API,
+location services, and local storage for managing favorite restaurants.
 
-💼 LinkedIn: Rawan Abuakleh
+### Travel Tracker
+
+A Python-based application for managing and tracking travel experiences.
+
+## Research
+
+My current research work focuses on AI-based marine debris detection and
+computer vision, with an emphasis on evaluating object detection models across
+different datasets and environments.
+
+## Currently Working On
+
+- Improving my software development skills
+- Exploring computer vision and machine learning
+- Building practical full-stack applications
+- Learning more about software architecture and system design
+
+## Connect
+
+LinkedIn: [Rawan Abuakleh](https://www.linkedin.com/in/rawan-abuakleh-07989331b/)
