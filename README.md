@@ -13,11 +13,19 @@
 
 </div>
 
+01 / Who I Am
+<div align="center">
+
+
+
+
+
+</div>
+
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="60%" valign="top">
 
-01 / Who I Am
 text
 name: Rawan
 role: Final-year IT student
@@ -31,22 +39,61 @@ focus:
 languages: [Arabic, English, a little Deutsch]
 motto: "Understand the problem before writing the code."
 </td>
-<td width="50%" valign="top">
+<td width="40%" valign="top">
 
-02 / What I'm Doing Now
-🏭 Training in the IT department of Beit Jala Pharmaceutical Company — real systems, real users, real uptime expectations
+Quick facts
 
-🎓 Completing my final year in Information Technology
-
-🧪 Learning how IT works inside a regulated, quality-driven industry
-
-🛠️ Turning coursework projects into things that actually run
-
-📚 Studying: databases, clean code, and practical automation
+🎓   IT student, graduating soon
+🏭   Training inside a regulated industry
+🌍   Studied abroad, trained abroad
+🗣️   Trilingual — AR / EN / DE (A2)
+🧭   Curious about systems that can't afford to fail
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+"Understand the problem before writing the code."
+
+</div>
+
+02 / What I'm Doing Now
+<table>
+<tr>
+<td width="50%" valign="top">
+
+🏭 On the job
+Training in the IT department of Beit Jala Pharmaceutical Company
+
+Supporting real systems, real users, real uptime expectations
+
+Learning how IT runs inside a regulated, quality-driven industry — where data integrity isn't optional
+
+Picking up documentation and ticketing habits from people who've done this for years
+
+</td>
+<td width="50%" valign="top">
+
+🎓 On the side
+Completing my final year in Information Technology
+
+Turning coursework projects into things that actually run
+
+Studying: databases, clean code, and practical automation
+
+Sharpening SQL and Linux fundamentals, one script at a time
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+🟣 Currently balancing: academic deadlines + factory-floor IT
+
+</div>
 
 03 / The Journey So Far
 <div align="center">
@@ -56,10 +103,39 @@ motto: "Understand the problem before writing the code."
 
 </div>
 
-Where	What	What I Took From It
-🇩🇪 Freie Universität Berlin	Academic exchange program	Studying in an international environment, working across cultures, and a much higher bar for independent research
-🇴🇲 Oman	Professional training program	Hands-on technical practice, teamwork under deadlines, and exposure to how the regional tech industry operates
-🏭 Beit Jala, Palestine	IT department — Beit Jala Pharmaceutical Company (current)	Enterprise IT in production: support, systems, data integrity, and why reliability matters when the product is medicine
+
+
+<table>
+<tr>
+<th width="22%">Where</th>
+<th width="30%">What</th>
+<th width="48%">What I Took From It</th>
+</tr>
+<tr>
+<td>🇩🇪 <b>Freie Universität Berlin</b></td>
+<td>Academic exchange program</td>
+<td>Studying in an international environment, working across cultures, and a much higher bar for independent research</td>
+</tr>
+<tr>
+<td>🇴🇲 <b>Oman</b></td>
+<td>Professional training program</td>
+<td>Hands-on technical practice, teamwork under deadlines, and exposure to how the regional tech industry operates</td>
+</tr>
+<tr>
+<td>🏭 <b>Beit Jala, Palestine</b></td>
+<td>IT department — Beit Jala Pharmaceutical Company <i>(current)</i></td>
+<td>Enterprise IT in production: support, systems, data integrity, and why reliability matters when the product is medicine</td>
+</tr>
+</table>
+
+<div align="center">
+
+
+
+
+
+</div>
+
 04 / Toolkit
 <div align="center">
 
