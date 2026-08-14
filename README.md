@@ -13,126 +13,16 @@
 
 </div>
 
-01 / Who I Am
-<div align="center">
+🚀 About Me
+🎓 Final-year IT student from Palestine — studied abroad at Freie Universität Berlin (academic exchange) and trained in Oman (professional training program)
 
+🏭 Currently an IT Trainee at Beit Jala Pharmaceutical Company, supporting real systems in a regulated, quality-driven industry
 
-
-
-
-</div>
-
-<table>
-<tr>
-<td width="60%" valign="top">
-
-text
-name: Rawan
-role: Final-year IT student
-base: Palestine
-currently: IT Trainee — Beit Jala Pharmaceutical Company
-focus:
-  - Software Development
-  - Data & Databases
-  - Systems & IT Infrastructure
-  - Automation & Support Engineering
-languages: [Arabic, English, a little Deutsch]
-motto: "Understand the problem before writing the code."
-</td>
-<td width="40%" valign="top">
-
-Quick facts
-
-🎓   IT student, graduating soon
-🏭   Training inside a regulated industry
-🌍   Studied abroad, trained abroad
-🗣️   Trilingual — AR / EN / DE (A2)
-🧭   Curious about systems that can't afford to fail
-
-</td>
-</tr>
-</table>
+💡 Focused on software development, databases, and IT automation — I like building things that keep running long after I've moved on
 
 <div align="center">
 
 "Understand the problem before writing the code."
-
-</div>
-
-02 / What I'm Doing Now
-<table>
-<tr>
-<td width="50%" valign="top">
-
-🏭 On the job
-Training in the IT department of Beit Jala Pharmaceutical Company
-
-Supporting real systems, real users, real uptime expectations
-
-Learning how IT runs inside a regulated, quality-driven industry — where data integrity isn't optional
-
-Picking up documentation and ticketing habits from people who've done this for years
-
-</td>
-<td width="50%" valign="top">
-
-🎓 On the side
-Completing my final year in Information Technology
-
-Turning coursework projects into things that actually run
-
-Studying: databases, clean code, and practical automation
-
-Sharpening SQL and Linux fundamentals, one script at a time
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-🟣 Currently balancing: academic deadlines + factory-floor IT
-
-</div>
-
-03 / The Journey So Far
-<div align="center">
-
-
-
-
-</div>
-
-
-
-<table>
-<tr>
-<th width="22%">Where</th>
-<th width="30%">What</th>
-<th width="48%">What I Took From It</th>
-</tr>
-<tr>
-<td>🇩🇪 <b>Freie Universität Berlin</b></td>
-<td>Academic exchange program</td>
-<td>Studying in an international environment, working across cultures, and a much higher bar for independent research</td>
-</tr>
-<tr>
-<td>🇴🇲 <b>Oman</b></td>
-<td>Professional training program</td>
-<td>Hands-on technical practice, teamwork under deadlines, and exposure to how the regional tech industry operates</td>
-</tr>
-<tr>
-<td>🏭 <b>Beit Jala, Palestine</b></td>
-<td>IT department — Beit Jala Pharmaceutical Company <i>(current)</i></td>
-<td>Enterprise IT in production: support, systems, data integrity, and why reliability matters when the product is medicine</td>
-</tr>
-</table>
-
-<div align="center">
-
-
-
-
 
 </div>
 
