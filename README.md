@@ -1,6 +1,10 @@
-Hey, Rawan here! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px">
-<h1>Understanding the problem before writing the code..</h1>
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:A855F7,100:22D3EE&height=200&section=header&text=Rawan%20Abuakleh&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Understanding%20the%20problem%20before%20writing%20the%20code&descAlignY=58&descSize=16" alt="Header wave banner" />
+
+</div>
+
+Hey, Rawan here! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28px" height="28px">
 <img src='https://raw.githubusercontent.com/aambrozkiewicz/aambrozkiewicz/master/gifs/hi.gif' alt='Wave' align='right' width="120"/>
 
 
@@ -18,13 +22,25 @@ Hey, Rawan here! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giph
 
 🛠️ Tech Stack
 Languages
-<p align="left"> <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Programming Languages" /> </p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,java,javascript,html,css,cpp" alt="Programming Languages" />
+</p>
+
+Python Java JavaScript SQL C++ HTML5 CSS3
 
 Databases & Data
-<p align="left"> <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" /> </p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=mysql,postgres" alt="Databases" />
+</p>
+
+MySQL PostgreSQL Database Design ER Modeling Query Optimization Excel
 
 Tools & Systems
-<p align="left"> <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma" alt="Tools & Systems" /> </p>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,figma,docker" alt="Tools & Systems" />
+</p>
+
+Git GitHub Linux Administration VS Code Networking Basics Figma
 
 Who Am I?
 python
@@ -69,3 +85,9 @@ Other Stuff
 📬 Reach me at abuaklehrawan@gmail.com
 
 💬 Suggestions on this README? Feel free to reach out.
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22D3EE,50:A855F7,100:7C3AED&height=140&section=footer" alt="Footer wave banner" />
+
+</div>
